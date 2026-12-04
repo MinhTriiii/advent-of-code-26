@@ -2,7 +2,7 @@
 from pathlib import Path
 
 with open(Path(__file__).parent / "input.txt", encoding="utf-8") as f:
-    field = [list(line.rstrip("\r\n")) for line in f]
+    field = [list(line.strip("\n")) for line in f]
 
 # Part 1
 # result = 0
