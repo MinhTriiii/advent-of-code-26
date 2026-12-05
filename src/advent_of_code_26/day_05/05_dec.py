@@ -49,7 +49,7 @@ buttons = ["9", "0->2", "1->9", "*7", "bksp", "/2", "*8", "4", "oct"]
 # print(missing)
 
 
-# Part 2
+# Part 2 (Tip from Claude)
 def press(input_value, button):
     match button:
         case "9":
